@@ -1,110 +1,186 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
+
+* {
     margin: 0;
-    padding: 20px;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
-
-.container {
-    width: 80%;
-    margin: auto;
-    background-color: white;
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 0 10px gray;
-}
-
-h1 {
-    text-align: center;
+body {
+    background: linear-gradient(135deg, #080c1f, #151b35, #25204a);
     color: white;
-    background-color: #222831;
-    padding: 20px;
-    border-radius: 8px;
-}
-
-
-h2 {
-    color: #222831;
-    border-bottom: 2px solid #00adb5;
-    padding-bottom: 8px;
-}
-
-
-.profile {
-    background-color: #eeeeee;
-    padding: 20px;
-    margin-top: 20px;
-    border-radius: 8px;
-}
-
-.profile img {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 10px;
-    display: block;
-    margin: auto;
-}
-
-
-p {
-    font-size: 16px;
+    padding: 40px 20px;
     line-height: 1.6;
-    color: #333333;
+}
+
+.box {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid #526dff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(75, 100, 255, 0.25);
+    transition: 0.4s;
+}
+
+.box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px #536dfe;
+}
+
+.box img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #7c8cff;
+    box-shadow: 0 0 20px #536dfe;
+    margin-bottom: 15px;
+}
+
+.box h2 {
+    color: #8fa3ff;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.box p {
+    margin: 8px;
+    color: #d5dcff;
+    font-size: 16px;
+}
+
+.box b {
+    color: #a78bfa;
 }
 
 .problem {
-    background-color: #eeeeee;
-    padding: 20px;
-    margin-top: 20px;
-    border-radius: 8px;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 30px;
+    background: #171e3b;
+    border-left: 5px solid #a78bfa;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(167, 139, 250, 0.15);
+    transition: 0.3s;
 }
 
+.problem:hover {
+    transform: translateX(5px);
+    border-left-color: #38bdf8;
+}
+
+.problem h2 {
+    color: #a78bfa;
+    margin-bottom: 15px;
+}
+
+.problem p {
+    color: #dce4ff;
+    text-align: justify;
+}
 
 .source {
-    margin-top: 20px;
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 30px;
+    background: #101729;
+    border: 1px solid #34466b;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.12);
 }
 
-pre {
-    background-color: #222831;
-    color: #00ffab;
-    padding: 20px;
-    border-radius: 8px;
+.source h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.source pre {
+    background: #080d19;
+    padding: 25px;
+    border-radius: 12px;
     overflow-x: auto;
-    font-size: 14px;
+    border: 1px solid #293b5c;
 }
 
-code {
+.source code {
+    color: #7dd3fc;
     font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 .output {
-    background-color: #eeeeee;
-    padding: 20px;
-    margin-top: 20px;
-    border-radius: 8px;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 30px;
+    text-align: center;
+    background: #171e3b;
+    border: 1px solid #526dff;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(83, 109, 254, 0.2);
+}
+
+.output h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
 }
 
 .output img {
     width: 100%;
-    max-width: 600px;
-    display: block;
-    margin: auto;
-    border-radius: 8px;
+    max-width: 450px;
+    border-radius: 12px;
+    border: 2px solid #7c8cff;
+    box-shadow: 0 0 15px #536dfe;
+    margin-bottom: 20px;
 }
 
+button {
+    background: linear-gradient(90deg, #536dfe, #a855f7);
+    color: white;
+    border: none;
+    padding: 12px 35px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #8b5cf6;
+    background: linear-gradient(90deg, #a855f7, #38bdf8);
+}
 
 footer {
     text-align: center;
-    background-color: #222831;
-    color: white;
-    padding: 10px;
-    margin-top: 25px;
-    border-radius: 8px;
+    margin-top: 40px;
+    padding: 20px;
+    color: #8fa3ff;
+    letter-spacing: 4px;
+    font-weight: bold;
+    border-top: 1px solid #34466b;
 }
 
-footer p {
-    color: white;
-    margin: 5px;
+@media screen and (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .box, .problem, .source, .output {
+        padding: 20px;
+    }
+
+    .box img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .source code {
+        font-size: 12px;
+    }
 }
