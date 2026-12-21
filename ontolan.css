@@ -9,7 +9,6 @@ body {
   margin: auto;
 }
 
-
 .profile-box {
   background: #141414;
   border: 1px solid #00e5ff;
@@ -63,7 +62,6 @@ body {
   font-size: 13px;
 }
 
-
 .problem-title {
   margin-top: 25px;
   border-left: 6px solid red;
@@ -76,7 +74,6 @@ body {
   letter-spacing: 1px;
 }
 
-
 .problem-box {
   background: #1a1a1a;
   border: 1px solid #333;
@@ -86,7 +83,6 @@ body {
   line-height: 1.6;
   font-size: 16px;
 }
-
 
 .code-curve-box {
   background: #111;
