@@ -1,17 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="Ontolan.css">
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    <h1>About Me</h1>
-    <img src="https://mail.google.com/mail/u/2/?ui=2&ik=fddeac0b7a&attid=0.1&permmsgid=msg-f:1883449470714395241&th=1a235b508e543a69&view=fimg&fur=ip&permmsgid=msg-f:1883449470714395241&sz=s0-l75-ft&attbid=ANGjdJ_UuvmUqeWZ0Gwm89XKWQJJh9I7mRn8xHKiJdBZh1zKhtpg5sTFbpKo6pRXH60bRpRlBN7o9wNqDGQkZ2qOSov14Uwot4FxUqdJy6WbamXRMH1FWMJOC0ldF3s&disp=emb&realattid=ii_1a235b4bfd1180395b51&zw" alt="me">
-    <p>Name: Diannah Jane D. Ontolan</p>
-    <p>School ID: 2026309543</p>
-    <p>Course/Section: BSIT-1B</p>
+  <div class="main-container">
+    <div class="profile-box">
+      <div class="profile-pic">
+        <img src="images/ontolan.jpg" alt="Ontolan's Picture" width="300">
+      </div>
+      <div class="profile-info">
+        <h1>Diannah Jane D. Ontolan</h1>
+        <p><span class="label">School ID:</span> 2026309543</p>
+        <p><span class="label">Course / Section:</span> BSIT 1B</p>
+        <p class="tag">#FutureProgrammer</p>
+      </div>
+    </div>
 
+    
+    <div class="problem-title">
+      <h2>Assigned Programming Problem:</h2>
+    </div>
+
+  
+    <div class="problem-box">
+      <p>A gasoline station records the fuel sales for 10 transactions. Create a program that analyzes the sales and counts how many transactions reached 50 or above.</p>
+    </div>
+
+  
+    <div class="code-curve-box">
+      <div class="code-label">C source code:</div>
+      <pre><code>#include &lt;stdio.h&gt;
+
+ int main() {
+    int sales[10];
+    int count = 0;
+    int i;
+
+    printf("Enter fuel sales: \n");
+    for (i = 0; i &lt; 10; i++) {
+        printf("Transaction %d: ", i + 1);
+        scanf("%d", &amp;sales[i]);
+        if (sales[i] &gt;= 50) {
+            count++;
+        }
+    }
+
+    printf("\nNumber of transactions that reached 50 or above: %d", count);
+    return 0;
+}</code></pre>
+    </div>
+
+    <div class="output-box">
+      <div class="output-label">C output:</div>
+      <div class="output-pic">
+<img src="images/ontolan's,screenshot.png" alt="Ontolan's Code Screenshot" width="390">
+      </div>
+    </div>
+<button onclick="window.open('front_page.html')">Back</button>
+  </div>
 
 </body>
 </html>

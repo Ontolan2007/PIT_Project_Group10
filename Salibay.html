@@ -1,17 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="Salibay.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    <p> Name: Joshua R. Salibay<p>
-    <p>School ID: 2026307032</p>
-    <p>Course/Section: BSIT-1B</p>
+    <div class="box">
+        <img src="images/salibay.jpg" alt="Salibay's Picture" width="300">
+           <h2>Student Information</h2>
+            <p><b>Name:</b> Joshua R. Salibay</p>
+            <p><b>School ID:</b> 2026307032</p>
+            <p><b>Course/Section:</b> BSIT 1B</p>
+        </div>
 
-<img src="https://scontent.fmnl9-5.fna.fbcdn.net/v/t51.82787-15/939949208_18039973379902234_5966147484638035202_n.webp?stp=dst-jpg_tt6&cstp=mx1440x1920&ctp=s1440x1920&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeGrznMLKCt4FUl_pac99i9EY7XJA4pi76NjtckDimLvo2oIbTjPWKZgCyBdJG3FgVda8iswD1EKXn3izm0ynDpH&_nc_ohc=DpP9ImDGPysQ7kNvwFJllFB&_nc_oc=Adozp5fxD0meiSM4xJEfF-aoCJ5Zhdw60UF0ZhfdnV5WqYj1kuRtkAJyQp7tPLjqU0Q&_nc_zt=23&_nc_ht=scontent.fmnl9-5.fna&_nc_gid=uTBo1ffdih-i_T-t7dOPmw&_nc_ss=7b3a8&oh=00_AQUr9_aOKWlJwG_DBSiVcjYvH4DJTTV7V6VVT-k-PuPQQQ&oe=6B159FE1" alt="alternatetext" width="500">
-            
+        <div class="problem">
+            <h2>Assigned Programming Problem</h2>
 
+            <p>
+                A coach records the points scored by 10 volleyball players. Create a program that analyzes the scores and counts how many players scored 15 or above.
+            </p>
+        </div>
+
+        <div class="source">
+            <h2>C Source Code</h2>
+
+            <pre><code>
+#include &lt;stdio.h&gt;
+
+int main() {
+    int scores[10];
+    int total = 0;
+    int highest, lowest;
+    int count = 0;
+    float average;
+
+    printf("VOLLEYBALL PLAYER SCORE ANALYZER\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Enter score of Player %d: ", i + 1);
+        scanf("%d", &amp;scores[i]);
+
+        total = total + scores[i];
+
+        if (scores[i] &gt;= 15) {
+            count++;
+        }
+    }
+
+    highest = scores[0];
+    lowest = scores[0];
+
+    for (int i = 1; i &lt; 10; i++) {
+        if (scores[i] &gt; highest) {
+            highest = scores[i];
+        } else if (scores[i] &lt; lowest) {
+            lowest = scores[i];
+        }
+    }
+
+    average = total / 10.0;
+
+    printf("\n--- SCORE RESULTS ---\n");
+
+    for (int i = 0; i &lt; 10; i++) {
+        printf("Player %d: %d points\n", i + 1, scores[i]);
+    }
+
+    printf("\nTotal Score: %d\n", total);
+    printf("Average Score: %.2f\n", average);
+    printf("Highest Score: %d\n", highest);
+    printf("Lowest Score: %d\n", lowest);
+    printf("Players who scored 15 or above: %d\n", count);
+
+    return 0;
+}
+            </code></pre>
+        </div>
+
+        <div class="output">
+            <h2>C Program Output</h2>
+
+        <img src="images/salibay's,Screensshot.jpeg" alt="Salibay's Code Screenshot" width="300">
+        <h1>    </h1>
+        <h1>    </h1>
+        <button onclick="window.open('front_page.html')">Back</button>
+    </div>
+<footer>
+            <p>THANK YOU</p>
+        </footer>
 </body>
 </html>

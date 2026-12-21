@@ -1,19 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <link rel="stylesheet" href="Saligan.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=, initial-scale=1.0">
     <title>Document</title>
 </head>
 <body>
-    <h>Basic Information<h1/n>
-        <P> Name: Ken P. Saligan<p>
-        <p>School ID: 2026306752</p>    
-        <p>Course/Section: BSIT-1B</p>
-         
-         <img src="c:\Users\Administrator\Downloads\35b49409-2e78-41b2-b208-66b86968df69.
-         jpeg" alt="alternatetext" width="500">
-            
+    <div class="box">
+        <img src="images/saligan.png" alt="Saligan's Picture" width="300">
+        <h1>Basic information</h1>
+        <h2> Name: Ken P. Saligan</h2>
+        <h2>School ID: 2026306752</h2>    
+        <h2>Course/Section: BSIT-1B</h2>
+        <h3> Assinged Programming Problem: </h3>
+        <h> A laundry shop records the income from 10 customer transactions. Create a program that analyzes the income and counts how many transacions reached  ₱300 or above.</h>
+        <section class="code">
+        <h>C Source Code: </h>
+        <pre><code>
+        #include &lt;stdio.h&gt;
 
+        int main() {
+            float income[10];
+            int i, count = 0;
+
+            for (i = 0; i &lt; 10; i++) {
+       
+            printf("Enter income of transaction %d: ", i + 1);
+            scanf("%f", &amp;income[i]);
+
+            if (income[i] &gt;= 300) {
+            count++;
+            }
+        }
+
+        printf("Transactions with income of P300 or above: %d\n", count);
+
+        return 0;
+        }
+    </code></pre>
+        <section class="pic-SS">
+        <img src="images/saligan's,Screensshot.jpeg" alt="Saligan's Code Screenshot" width="300">
+        <img src="images/saligan'sScreenschot2.jpeg" alt="Saligan's Code Screenshot" width="300">
+        <p>THANK YOU!!</p>
+        <button onclick="window.open('front_page.html')">Back</button>
+        
+    </div>
 </body>
 </html>

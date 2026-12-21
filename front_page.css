@@ -1,0 +1,106 @@
+body {
+    background-image: url("images/MineCraft.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+section {
+    margin: 15px 0;
+}
+button {
+    background-color: #777777;
+    background-image:
+    /*ang epeating-linear-gradient kay katong slanting nga line sa button,
+      45deg(degrees) para ma slanting, transparen- para naay part sa pattern
+      ma invisible, rgba kay mag add ug black tas ang opacity kay 15%*/
+        repeating-linear-gradient(
+            45deg,
+            transparent 0px,
+            transparent 8px,
+            rgba(0,0,0,0.15) 9px,
+            transparent 12px
+        );
+    /*para ni sa text sa button*/
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    /*add ug border around sa button tas thikness ni tas mga color*/
+    border: 4px solid #454545;
+    border-top-color: #999999;
+    border-left-color: #999999;
+
+    /*mag add ug space inside sa button 12px kay up and down tas 20px
+      kay paras left and right ang cursor kay para ma himo tudlo bsta mag
+      hover ang cursor sa button*/
+    padding: 12px 30px;
+    cursor: pointer;
+
+    /*shadushadooo*/
+    box-shadow: 4px 4px 0px #292929;
+}
+
+/* para mag hover-hover kintahay*/
+button:hover {
+    background-color: #929292;
+    transform: translateY(-2px);
+}
+
+/* para mu itom ug i point ug cuesor*/
+button:active {
+    transform: translateY(3px);
+    box-shadow: 1px 1px 0px #292929;
+}
+
+button:hover {
+    background-color: #333;
+    color: rgb(11, 63, 206);
+}
+.hehee {
+    ul{
+        font-family:Arial, sans-serif;
+        font-size: 50px;
+        text-align: justify;
+    }
+}
+.huhuu {
+    ul{
+        font-family:Arial, sans-serif;
+        font-size: 50px;
+        text-align: center;
+    }
+}
+ul {
+    list-style: none;
+    padding: none;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 20px;
+}
+.hoho {
+    ul {
+    list-style: none;
+    padding: none;
+    margin: 20px auto;
+    text-align: center;   
+    }
+}
+h3 {
+    text-align: left;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px auto;
+}

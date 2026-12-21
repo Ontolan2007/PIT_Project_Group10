@@ -1,0 +1,73 @@
+/*Page Background tas text*/
+body {
+  background-color: #e8f3fb;
+  color: #1f2937;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.5;
+  margin: 0;
+  padding: 1rem;
+}
+ 
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+h1 { font-size: 1.8rem; }
+h2 { font-size: 1.3rem; margin-top: 2.5rem; color: #0b5c8a; }
+
+/* Tables kating 6 ka table... I think */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-bottom: 1rem;
+  font-size: .95rem;
+}
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: .6rem .75rem;
+  text-align: left;
+  vertical-align: top;
+}
+thead th {
+  background-color: #0b7bbf;
+  color: #ffffff;
+}
+tbody th {
+  background-color: #f1f5f9;
+  width: 22%;
+}
+td p, th p { margin: 0 0 .5rem; }
+
+/* Problem statement */
+blockquote {
+  margin: 1rem 0;
+  padding: 1rem 1.25rem; 
+  border-left: 5px solid #0b7bbf;
+  background-color: #f1f7fb;
+}
+
+/* Para ma lahi-lahi ang color sa box-box pero wamn ming gana ug lahion
+so wa nalang gamita gi white nalang Empathy map (Worksheet 5) */
+.empathy td { border: 1px solid #ffffff; }
+.empathy tr:nth-child(1) td:nth-child(1) { background-color: #ffffff; } /* SAY'S */
+.empathy tr:nth-child(1) td:nth-child(2) { background-color: #ffffff; } /* THINK'S */
+.empathy tr:nth-child(2) td:nth-child(1) { background-color: #ececec; } /* DOES */
+.empathy tr:nth-child(2) td:nth-child(2) { background-color: #ffffff; } /* FEEL'S */
+.empathy tr:nth-child(3) td:nth-child(1) { background-color: #fdfdfd; } /* NEED'S */
+.empathy tr:nth-child(3) td:nth-child(2) { background-color: #ffffff; } /* PAINS */
+
+/* para ma scroll-scroll side ways ug phone gamiton ug mag open sa webpage */
+@media (max-width: 640px) {
+  table { display: block; overflow-x: auto; }
+}
+
+button {
+    color: #0b7bbf;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
