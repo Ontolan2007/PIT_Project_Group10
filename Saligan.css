@@ -106,7 +106,7 @@ pre {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
 }
 
-/* Back button: centered below everything */
+/* Back button: centered below n everything */
 button {
     display: block;
     margin: 30px auto 0;
@@ -127,7 +127,7 @@ button:hover {
     transform: translateY(-2px);
 }
 
-/* Phones */
+/* para pedi sa Phones */
 @media (max-width: 600px) {
     .box {
         padding: 20px;
